@@ -4,6 +4,7 @@ Themes and apps for iPod Nano 7 using NanoApps
 My first NanoApps release for iPod Nano 7th Generation.
 
 Includes the iPod nano 7 stock wallpaper and matching watch face for each iPod color.
+it also saves you themes even after restarting the iPod. 
 
 Download wallpaper.zip and install it using NanoApps.
 
