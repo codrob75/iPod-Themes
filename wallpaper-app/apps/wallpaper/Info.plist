@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>	<string>org.nanoapps.wallpaper</string>
+	<key>CFBundleName</key>		<string>iPod Themes</string>
+	<key>CFBundleExecutable</key>	<string>wallpaper</string>
+	<key>HBAppKind</key>			<integer>1</integer>
+	<key>HBIconGlyph</key>		<string>palette</string>
+	<key>HBIconColor</key>		<string>#ec407a</string>
+</dict>
+</plist>
